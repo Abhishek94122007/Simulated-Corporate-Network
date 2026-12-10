@@ -1,0 +1,7 @@
+- Host-only network screenshot
+- Target IP screenshot
+- Nmap service inventory
+- FTP anonymous-access transcript
+- SQL injection baseline/test request and response
+- Exact legacy service version and matching advisory
+- Remediation retest evidence

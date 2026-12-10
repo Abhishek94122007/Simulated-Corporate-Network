@@ -1,0 +1,9 @@
+F-03 legacy service evidence template
+Target IP: [value]
+Port/service: [confirmed value]
+Exact package/version: [from target]
+Discovery output: [genuine output]
+Vendor advisory/CVE: [verified reference]
+Safe validation: [minimal output or not validated]
+Limitations: [value]
+A banner alone does not prove exploitability. No persistence/destructive actions.

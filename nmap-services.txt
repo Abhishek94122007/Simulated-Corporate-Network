@@ -1,0 +1,2 @@
+Placeholder only. Replace with actual output from your authorised lab:
+nmap -sV --top-ports 1000 -oN evidence/nmap-services.txt <LAB_TARGET_IP>

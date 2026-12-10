@@ -1,0 +1,8 @@
+F-02 SQL injection evidence template
+Lab URL/application/security level: [value]
+Timestamp: [value]
+Baseline request/response: [sanitised evidence]
+Training test request/response: [sanitised evidence]
+Explain the observed difference: [value]
+Data used: synthetic training data only.
+Do not dump tables or access personal information.

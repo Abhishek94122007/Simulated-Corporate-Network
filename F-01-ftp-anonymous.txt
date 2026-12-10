@@ -1,0 +1,9 @@
+F-01 FTP evidence template
+Target IP: [actual lab IP]
+Timestamp/timezone: [value]
+Tester VM: [OS/IP]
+Command/client: [value]
+Observed output: [paste genuine output]
+Conclusion: [anonymous login accepted/rejected; listing allowed/denied]
+Screenshot: [filename]
+Replace this template with genuine evidence; do not include private data.
